@@ -1,0 +1,13 @@
+{
+  "last_successful_run_id": "run_ea00f5dc50e6",
+  "processed_files": {
+    "orders_batch_2026-12-01.csv": "92a5215ef17ba49be02113b5254ad1c8f8517c7c48135330c68ee72fb4dc66be",
+    "orders_batch_2026-12-02.csv": "edabd5b0611ef911659c38994ad75830915859e8dce56d006cd9fd7f4444dbb2",
+    "orders_batch_2026-12-03.csv": "87b9afcaee0b52d81bca9548a193502063956898284d9954a67f2ff650244a8c",
+    "orders_batch_2026-12-04.csv": "4da7796f670c1312c2ec15cb84575a4d3b03ec4e1a31e30a397c74f8eb8de416",
+    "orders_batch_2026-12-05.csv": "3ecef643dfec95d0d36ec047140a80be8c64d3581c436b5aad2b1a44514ae81a",
+    "orders_batch_2026-12-06.csv": "898b653ed22790ea87338d12784c48fbda368862fdbb74dfeec99c6a82bd14a9"
+  },
+  "total_processed_rows": 160,
+  "updated_at": "2026-12-14T11:49:31.641474+00:00"
+}

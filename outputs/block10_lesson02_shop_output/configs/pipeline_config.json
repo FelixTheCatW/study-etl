@@ -1,0 +1,20 @@
+{
+  "catalog_path": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\raw\\catalog.html",
+  "checkpoint_path": "..\\..\\outputs\\block10_lesson02_shop_output\\state\\checkpoint.json",
+  "events_path": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\raw\\api_events.jsonl",
+  "inbox_dir": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\inbox",
+  "mart_path": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\mart\\daily_category_mart.csv",
+  "master_path": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\mart\\orders_master.csv",
+  "max_quantity": 1000,
+  "min_quantity": 1,
+  "mode": "incremental_batches",
+  "orders_path": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\raw\\orders.csv",
+  "processed_dir": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\processed",
+  "raw_sha256": {
+    "api_events.jsonl": "9aa88a8cea05fc2c8537601a0b162e07e7ec5df713ada8da2e4cc3c1eb00c13e",
+    "catalog.html": "2b9876c6d4bbd580f5b6bc2b47151140ab7d70659ad3f57aa28e58a80d1b612d",
+    "orders.csv": "2231bcff63c65a329ba85b2d5cbf126d01c5865f082a82cd529c181e4019c2f9"
+  },
+  "rejected_dir": "..\\..\\outputs\\block10_lesson02_shop_output\\data\\rejected",
+  "run_log_path": "..\\..\\outputs\\block10_lesson02_shop_output\\logs\\etl_run_log.csv"
+}

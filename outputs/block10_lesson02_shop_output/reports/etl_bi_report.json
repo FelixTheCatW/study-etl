@@ -1,0 +1,15 @@
+{
+  "case": "internet_shop_block9",
+  "delivered_orders": 125,
+  "duplicate_rejected_rows": 1,
+  "late_deliveries": 59,
+  "late_rate_among_delivered": 0.472,
+  "local_rejected_rows": 3,
+  "master_rows": 160,
+  "metric_note": "order_value_rub = стоимость заказов, не выручка",
+  "order_value_rub": 595110,
+  "processed_files": 6,
+  "reconciliation_ok": true,
+  "source_rows": 164,
+  "undelivered_orders": 35
+}
