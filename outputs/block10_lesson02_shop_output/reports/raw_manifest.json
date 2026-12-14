@@ -1,0 +1,17 @@
+{
+  "origin": "block09_lesson12_raw",
+  "sources": {
+    "api_events.jsonl": {
+      "bytes": 58433,
+      "sha256": "9aa88a8cea05fc2c8537601a0b162e07e7ec5df713ada8da2e4cc3c1eb00c13e"
+    },
+    "catalog.html": {
+      "bytes": 1422,
+      "sha256": "2b9876c6d4bbd580f5b6bc2b47151140ab7d70659ad3f57aa28e58a80d1b612d"
+    },
+    "orders.csv": {
+      "bytes": 13621,
+      "sha256": "2231bcff63c65a329ba85b2d5cbf126d01c5865f082a82cd529c181e4019c2f9"
+    }
+  }
+}
