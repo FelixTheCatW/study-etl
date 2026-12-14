@@ -1,0 +1,27 @@
+{
+  "artifacts": {
+    "bi_mart": "data/mart/daily_category_mart.csv",
+    "data_catalog": "reports/data_catalog.csv",
+    "quality_report": "reports/quality_report.json"
+  },
+  "data_origin": "block09_lesson12_raw",
+  "kpi": {
+    "average_order_value_rub": 3719.44,
+    "delivered_orders": 125,
+    "late_deliveries": 59,
+    "late_share_of_delivered_pct": 47.2,
+    "metric_notice": "order_value_rub не является фактически полученной выручкой",
+    "ordered_units": 320,
+    "total_order_value_rub": 595110,
+    "total_orders": 160
+  },
+  "lesson": "block10_lesson01",
+  "quality_checks_passed": 11,
+  "reproducibility": {
+    "mart_sha256": "d1fe53e55c20114762505debfc137e27d842a5e2f340f263a9964c78b8a55b83",
+    "passed": true,
+    "raw_unchanged": true,
+    "same_rows": 80
+  },
+  "status": "passed"
+}

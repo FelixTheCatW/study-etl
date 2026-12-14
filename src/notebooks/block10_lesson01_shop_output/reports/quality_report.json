@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "event_id_unique": true,
+    "events_reconciled": true,
+    "known_order_fk": true,
+    "known_product_fk": true,
+    "late_unknown_without_delivery": true,
+    "order_id_unique": true,
+    "orders_reconciled": true,
+    "positive_quantity": true,
+    "product_id_unique": true,
+    "raw_hashes_match": true,
+    "valid_delivery_dates": true
+  },
+  "clean_rows": {
+    "events": 480,
+    "orders": 160,
+    "products": 8
+  },
+  "raw_rows": {
+    "events": 485,
+    "orders": 164,
+    "products": 8
+  },
+  "rejected_rows": {
+    "events": 5,
+    "orders": 4
+  },
+  "source": "block09_lesson12_raw"
+}

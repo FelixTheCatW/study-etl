@@ -1,0 +1,10 @@
+{
+  "average_order_value_rub": 3719.44,
+  "delivered_orders": 125,
+  "late_deliveries": 59,
+  "late_share_of_delivered_pct": 47.2,
+  "metric_notice": "order_value_rub не является фактически полученной выручкой",
+  "ordered_units": 320,
+  "total_order_value_rub": 595110,
+  "total_orders": 160
+}
