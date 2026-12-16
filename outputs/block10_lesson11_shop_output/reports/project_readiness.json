@@ -1,0 +1,8 @@
+{
+  "lesson": "10.11",
+  "source": "..\\..\\outputs\\block10_lesson10_shop_output\\data\\clean\\orders_clean.csv",
+  "orders_count": 160,
+  "documents_ready": true,
+  "final_pipeline_ready": false,
+  "missing_files": []
+}
