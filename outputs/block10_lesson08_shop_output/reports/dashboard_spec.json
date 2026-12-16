@@ -1,0 +1,18 @@
+{
+  "title": "BI интернет-магазина",
+  "kpi": [
+    "orders_count",
+    "units_sold",
+    "order_value_rub",
+    "avg_order_value_rub"
+  ],
+  "charts": [
+    "daily_order_value.png",
+    "category_order_value.png"
+  ],
+  "tables": [
+    "daily_metrics.csv",
+    "category_metrics.csv",
+    "city_metrics.csv"
+  ]
+}
