@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>BI-отчёт интернет-магазина</title>
+<style>
+body {font-family:Arial,sans-serif;max-width:960px;margin:30px auto;line-height:1.5}
+table {border-collapse:collapse;width:100%} th,td {border:1px solid #ddd;padding:7px}
+th {background:#eee} img {max-width:100%}
+</style></head><body>
+<h1>BI-отчёт интернет-магазина</h1>
+<p>Период: 2026-09-01 — 2026-09-28</p>
+<p>Категория: Все; город: Все</p>
+<h2>Основные показатели</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>orders_count</th>
+      <th>units_sold</th>
+      <th>order_value_rub</th>
+      <th>avg_order_value_rub</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>160</td>
+      <td>320</td>
+      <td>595110.0</td>
+      <td>3719.44</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Выводы</h2><ul><li>За период 2026-09-01 — 2026-09-28 оформлено 160 заказов.</li><li>Общая стоимость оформленных заказов: 595,110 руб.</li><li>Наибольшая стоимость заказов приходится на категорию «электроника».</li><li>Для выяснения причин различий сравните спрос и ассортимент категорий.</li><li>В данных нет подтверждения оплат: стоимость заказов не равна выручке.</li></ul>
+<h2>Динамика заказов</h2><img src="charts/daily.png" alt="Динамика заказов">
+<h2>Сравнение категорий</h2><img src="charts/categories.png" alt="Категории товаров">
+<h2>Таблица по категориям</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>category</th>
+      <th>orders_count</th>
+      <th>order_value_rub</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>электроника</td>
+      <td>40</td>
+      <td>294210</td>
+    </tr>
+    <tr>
+      <td>дом</td>
+      <td>40</td>
+      <td>145200</td>
+    </tr>
+    <tr>
+      <td>спорт</td>
+      <td>40</td>
+      <td>108100</td>
+    </tr>
+    <tr>
+      <td>книги</td>
+      <td>40</td>
+      <td>47600</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Детализация категории «электроника»</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>order_id</th>
+      <th>order_date</th>
+      <th>city</th>
+      <th>product_id</th>
+      <th>quantity</th>
+      <th>order_value_rub</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>O000000044</td>
+      <td>2026-09-08</td>
+      <td>Тверь</td>
+      <td>P004</td>
+      <td>3</td>
+      <td>14970</td>
+    </tr>
+    <tr>
+      <td>O000000092</td>
+      <td>2026-09-16</td>
+      <td>Тверь</td>
+      <td>P004</td>
+      <td>3</td>
+      <td>14970</td>
+    </tr>
+    <tr>
+      <td>O000000068</td>
+      <td>2026-09-12</td>
+      <td>Тверь</td>
+      <td>P004</td>
+      <td>3</td>
+      <td>14970</td>
+    </tr>
+    <tr>
+      <td>O000000020</td>
+      <td>2026-09-04</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>3</td>
+      <td>14970</td>
+    </tr>
+    <tr>
+      <td>O000000140</td>
+      <td>2026-09-24</td>
+      <td>Тверь</td>
+      <td>P004</td>
+      <td>3</td>
+      <td>14970</td>
+    </tr>
+    <tr>
+      <td>O000000116</td>
+      <td>2026-09-20</td>
+      <td>Тверь</td>
+      <td>P004</td>
+      <td>3</td>
+      <td>14970</td>
+    </tr>
+    <tr>
+      <td>O000000004</td>
+      <td>2026-09-02</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000076</td>
+      <td>2026-09-14</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000052</td>
+      <td>2026-09-10</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000124</td>
+      <td>2026-09-22</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000100</td>
+      <td>2026-09-18</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000028</td>
+      <td>2026-09-06</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000148</td>
+      <td>2026-09-26</td>
+      <td>Пермь</td>
+      <td>P004</td>
+      <td>2</td>
+      <td>9980</td>
+    </tr>
+    <tr>
+      <td>O000000131</td>
+      <td>2026-09-23</td>
+      <td>Самара</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+    <tr>
+      <td>O000000035</td>
+      <td>2026-09-07</td>
+      <td>Казань</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+    <tr>
+      <td>O000000059</td>
+      <td>2026-09-11</td>
+      <td>Самара</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+    <tr>
+      <td>O000000107</td>
+      <td>2026-09-19</td>
+      <td>Самара</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+    <tr>
+      <td>O000000155</td>
+      <td>2026-09-27</td>
+      <td>Самара</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+    <tr>
+      <td>O000000011</td>
+      <td>2026-09-03</td>
+      <td>Казань</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+    <tr>
+      <td>O000000083</td>
+      <td>2026-09-15</td>
+      <td>Самара</td>
+      <td>P003</td>
+      <td>3</td>
+      <td>7470</td>
+    </tr>
+  </tbody>
+</table>
+<p><small>Стоимость оформленных заказов — не подтверждённая выручка.</small></p>
+</body></html>
