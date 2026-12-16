@@ -1,0 +1,12 @@
+{
+  "extract": [],
+  "transform": [
+    "extract"
+  ],
+  "quality": [
+    "transform"
+  ],
+  "report": [
+    "quality"
+  ]
+}

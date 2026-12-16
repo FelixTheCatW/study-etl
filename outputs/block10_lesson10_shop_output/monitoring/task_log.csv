@@ -1,0 +1,8 @@
+run_name,task,status,seconds,message
+regular_run,extract,success,0.0199,Прочитано 160 заказов
+regular_run,transform,success,0.0046,Подготовлено 160 строк
+regular_run,quality,success,0.0017,Проверка качества пройдена
+regular_run,report,success,0.0179,Сохранены KPI и две BI-витрины
+error_demo,extract,success,0.0023,Прочитано 160 заказов
+error_demo,transform,success,0.0039,Подготовлено 160 строк
+error_demo,quality,failed,0.0017,Количество и стоимость должны быть больше нуля
